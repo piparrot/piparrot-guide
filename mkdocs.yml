@@ -1,0 +1,7 @@
+site_name: PiParrot Guide
+site_description: A short guide to PiParrot, a free picture dictionary with everyday words in 23 languages.
+site_url: https://piparrot.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
